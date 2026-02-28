@@ -310,7 +310,10 @@ connect to this database and an async search will begin.
 
 ## Cloud AutoML
 Want to try higher performance AutoML without writing code? Try:
-https://cloud.google.com/automl-tables
+https://cloud.google.com/automl-table
 1 изменение 2 ветки
 2 изменение 2 ветки
 3 изменение 2 ветки
+1 изменение 1 ветки
+2 изменение 1 ветки
+3 изменение 1 ветки
